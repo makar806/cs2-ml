@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_new_FINAL_predictions",
+  "frozen_utc": "2026-12-10T12:02:17.144138+00:00",
+  "checkpoint": "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\runs\\main-v1\\last.pt",
+  "checkpoint_sha256": "90291eec4a8d51a962073ac89b0cd04df5efd8946f444b15627f1a8d7a45d3c3",
+  "selected_run": "main-v1",
+  "selection_scope": "Only previously disclosed historical DEV, all7 episodes and35 empty controls. No new FINAL model outputs viewed.",
+  "selection_rule": "Require no loss of5 baseline-correct DEV frames, no worse all-ID deadline outcomes, and unchanged empty alerts/boxes. Both checkpoints tie. Select fixed20epoch main trained on205 historical TRAIN crops for broader TRAIN support; no evidence of improved episode-level timeliness over pilot or original V18.",
+  "rationale": [
+    "main and pilot each5hit1miss1ambiguous; original V18 center identical",
+    "both preserve5/5 original center-correct frames",
+    "both6/6 matched target crops inside body vs original center5/6; this extra hit remains ambiguous by deadline",
+    "both0/35 empty alert frames,0empty boxes; all original empty controls already have zero detections",
+    "main uses26 manually annotated oldTRAIN crops plus179 QC historical pseudo-label crops; fixed recipe205crops20epochs260steps,42state tensors changed",
+    "exact checkpoint reload/inference equality passed; first12epoch loss replay matches interrupted process"
+  ],
+  "dev_summary": {
+    "center": {
+      "verdicts": {
+        "hit": 5,
+        "miss": 1,
+        "ambiguous": 1
+      },
+      "fp_frames": 0,
+      "fp_boxes": 0,
+      "empty_frames": 35
+    },
+    "pilot-v1": {
+      "verdicts": {
+        "hit": 5,
+        "miss": 1,
+        "ambiguous": 1
+      },
+      "fp_frames": 0,
+      "fp_boxes": 0,
+      "empty_frames": 35
+    },
+    "main-v1": {
+      "verdicts": {
+        "hit": 5,
+        "miss": 1,
+        "ambiguous": 1
+      },
+      "fp_frames": 0,
+      "fp_boxes": 0,
+      "empty_frames": 35
+    }
+  },
+  "baseline_preservation": {
+    "pilot-v1": {
+      "good_center_frames": 5,
+      "preserved": 5
+    },
+    "main-v1": {
+      "good_center_frames": 5,
+      "preserved": 5
+    }
+  },
+  "candidate_sha256": {
+    "pilot-v1": "4650a12c3368f7e2d0339f5233a0ed5f785e2c21235e4cae5b1a25547eb65d40",
+    "main-v1": "90291eec4a8d51a962073ac89b0cd04df5efd8946f444b15627f1a8d7a45d3c3"
+  },
+  "comparison_file": "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\runs\\dev-comparison-all7.json",
+  "comparison_sha256": "d0ecbf53131c5c74680d3fccd58601a25d76e50f33cf977784cc7b3958e57d7f",
+  "training_report": "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\runs\\main-v1\\report.json",
+  "training_report_sha256": "8f130eae1b79dcd85c89e4813b24b6d6473e3db2b3d3d4d2bebccded33a60811",
+  "train_manifest_sha256": "6d15b9a027b7e96055935a96633abf15d6a4ccc8ae4c4c05ee788b0a986c209b",
+  "limitations": [
+    "DEV is tiny, previously disclosed and sparse; no claim of independent generalization or24/30 gate",
+    "historical mask supervision is pseudo-labels, not manual ground truth",
+    "localizer cannot recover targets missed by frozen V18 detector",
+    "empty-control FP equality is structural under preserved frozen detections"
+  ],
+  "new_final_predictions_read": false
+}

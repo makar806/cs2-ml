@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "audited_utc": "2026-12-10T12:09:08.234934+00:00",
+  "method": "No paired.py or diagnose_final.py imports. cv2.pointPolygonTest; polygon vertices, rectangle corners and orientation-based segment intersection.",
+  "input_sha256": {
+    "paired.json": "31d0d6fc8da334dc7381b3100f788bfecc5642bfd67eca765a98b5d12e2b25ce",
+    "diagnostics.json": "b44afe5996cd3ac849dac80fa16547fd5e1b55e4910025e57a605f005851986d",
+    "annotations.json": "02455498c327de0b797bc91c1161b157b8a9574f260ac6ac4db6c778bf84d7df",
+    "v18.json": "2082278a9ddf110bdc9ba66e058977678b217e636a761ff75be6b58c5a8287cf",
+    "points.json": "afcc53fa5f483e5956de78e8906fd738286d94941a9cb6c7bb864c70664ea468",
+    "registration.json": "5a20ae752a1e490496433f969f9ff07e4843d740fa282d54126bb995da1e6359"
+  },
+  "checks": {
+    "paired_input_hashes": {
+      "annotations": true,
+      "registration": true,
+      "v18": true,
+      "candidate": true
+    },
+    "points_bound_to_v18": true,
+    "checkpoint": true,
+    "model_selection": true,
+    "protocol": true,
+    "detector_weights": true,
+    "annotations": {
+      "2391551": true,
+      "2391819": true,
+      "2391936": true,
+      "2391954": true,
+      "2391961": true,
+      "2392068": true,
+      "2392198": true,
+      "2392201": true,
+      "2392207": true,
+      "2392208": true,
+      "2392267": true,
+      "2392271": true,
+      "2392276": true,
+      "2392303": true,
+      "2392307": true,
+      "2392371": true,
+      "2392444": true,
+      "2392469": true,
+      "2392552": true,
+      "2392588": true,
+      "2392589": true,
+      "2392598": true,
+      "2392602": true,
+      "2392692": true,
+      "2392702": true,
+      "2392714": true,
+      "2392736": true,
+      "2392809": true,
+      "2392819": true,
+      "2393087": true
+    },
+    "exclusion_provenance": {
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\data\\split.json": true,
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\summary.json": true,
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\outputs\\visibility25\\evidence.json": true,
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\acquisition\\selection.json": true
+    },
+    "media": {
+      "2391551": true,
+      "2391819": true,
+      "2391936": true,
+      "2391954": true,
+      "2391961": true,
+      "2392068": true,
+      "2392198": true,
+      "2392201": true,
+      "2392207": true,
+      "2392208": true,
+      "2392267": true,
+      "2392271": true,
+      "2392276": true,
+      "2392303": true,
+      "2392307": true,
+      "2392371": true,
+      "2392444": true,
+      "2392469": true,
+      "2392552": true,
+      "2392588": true,
+      "2392589": true,
+      "2392598": true,
+      "2392602": true,
+      "2392692": true,
+      "2392702": true,
+      "2392714": true,
+      "2392736": true,
+      "2392809": true,
+      "2392819": true,
+      "2393087": true
+    },
+    "source_hash_binding": true,
+    "detector_source_manifest_hash": true,
+    "frame_coverage": true,
+    "detection_contract_errors": [],
+    "candidate_points_outside_box": [],
+    "image_hash_mismatch": [],
+    "reconstructed_exclusions_match": {
+      "train": true,
+      "dev": true,
+      "revealed30": true,
+      "known_detector_history_and_collections": true
+    }
+  },
+  "unique_matches": 30,
+  "episodes": 30,
+  "unique_source_sha256": 30,
+  "unique_source_paths": 30,
+  "cross_match": {
+    "train": {
+      "ids": 57,
+      "overlap": []
+    },
+    "dev": {
+      "ids": 7,
+      "overlap": []
+    },
+    "revealed30": {
+      "ids": 30,
+      "overlap": []
+    },
+    "known_detector_history_and_collections": {
+      "ids": 302,
+      "overlap": []
+    }
+  },
+  "independent_summary": {
+    "v18": {
+      "verdicts": {
+        "hit": 15,
+        "ambiguous": 8,
+        "miss": 7
+      },
+      "fp_frames": 7,
+      "fp_boxes": 7,
+      "empty_frames": 150
+    },
+    "candidate": {
+      "verdicts": {
+        "hit": 18,
+        "ambiguous": 7,
+        "miss": 5
+      },
+      "fp_frames": 7,
+      "fp_boxes": 7,
+      "empty_frames": 150
+    }
+  },
+  "paired_verdicts": {
+    "hit->hit": 15,
+    "ambiguous->ambiguous": 6,
+    "miss->ambiguous": 1,
+    "miss->hit": 2,
+    "miss->miss": 4,
+    "ambiguous->hit": 1,
+    "ambiguous->miss": 1
+  },
+  "paired_reproduction_differences": [],
+  "confirmed_point_inside_frozen_box_ceiling": 19,
+  "matches_with_detection_by_lower": 22,
+  "matches_with_intersecting_box_by_upper": 28,
+  "ceiling_rows": [
+    {
+      "match_id": "2391551",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2391819",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2391936",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2391954",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2391961",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392068",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392198",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392201",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392207",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392208",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392267",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392271",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392276",
+      "by_lower_certain": false,
+      "by_upper": false,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392303",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392307",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392371",
+      "by_lower_certain": false,
+      "by_upper": false,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392444",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392469",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392552",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392588",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392589",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392598",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392602",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    },
+    {
+      "match_id": "2392692",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392702",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392714",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392736",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392809",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2392819",
+      "by_lower_certain": true,
+      "by_upper": true,
+      "detection_by_lower": true
+    },
+    {
+      "match_id": "2393087",
+      "by_lower_certain": false,
+      "by_upper": true,
+      "detection_by_lower": false
+    }
+  ],
+  "rounding_sensitivity": {
+    "0": {
+      "changed_verdicts": [
+        {
+          "match_id": "2392271",
+          "arm": "v18",
+          "exact": "miss",
+          "rounded": "ambiguous"
+        }
+      ]
+    },
+    "1": {
+      "changed_verdicts": []
+    },
+    "2": {
+      "changed_verdicts": []
+    },
+    "3": {
+      "changed_verdicts": []
+    },
+    "6": {
+      "changed_verdicts": []
+    }
+  },
+  "decoded_images_verified": 240,
+  "thresholded_detections_checked": 59,
+  "annotation_uncertainty": {
+    "possible_early_matches": 5,
+    "possible_early_frames": 5,
+    "interval_deadline_matches": 13,
+    "uncertain_body_matches": 9,
+    "uncertain_body_frames": 13,
+    "incomplete_mask_matches": 0,
+    "incomplete_mask_frames": 0
+  },
+  "limitations": [
+    "19/30 is an oracle upper bound only for one or more points constrained inside original thresholded boxes, on frozen annotated frames and confirmed-mask/lower-deadline criterion; it is not an upper bound on a new detector or unconstrained point outputs.",
+    "28/30 upper-deadline intersections include uncertain timing/body and cannot be reported as confirmed hits.",
+    "Source independence established against known local manifests only; upstream V18 weight-training lineage unavailable.",
+    "Empty-control FP equality is structural because both arms preserve identical detection lists; point relocation cannot reduce alert/box counts.",
+    "Rounding sensitivity is diagnostic only; exact stored coordinates define the registered result.",
+    "This audit verifies arithmetic, geometry and provenance binding; it does not independently redraw all visible-body ground truth."
+  ],
+  "box_rounding_sensitivity": {
+    "0": {
+      "confirmed_ceiling": 19,
+      "match_ids": [
+        2391551,
+        2391819,
+        2392068,
+        2392201,
+        2392208,
+        2392267,
+        2392271,
+        2392303,
+        2392307,
+        2392444,
+        2392469,
+        2392552,
+        2392588,
+        2392598,
+        2392692,
+        2392702,
+        2392736,
+        2392809,
+        2392819
+      ]
+    },
+    "1": {
+      "confirmed_ceiling": 19,
+      "match_ids": [
+        2391551,
+        2391819,
+        2392068,
+        2392201,
+        2392208,
+        2392267,
+        2392271,
+        2392303,
+        2392307,
+        2392444,
+        2392469,
+        2392552,
+        2392588,
+        2392598,
+        2392692,
+        2392702,
+        2392736,
+        2392809,
+        2392819
+      ]
+    },
+    "2": {
+      "confirmed_ceiling": 19,
+      "match_ids": [
+        2391551,
+        2391819,
+        2392068,
+        2392201,
+        2392208,
+        2392267,
+        2392271,
+        2392303,
+        2392307,
+        2392444,
+        2392469,
+        2392552,
+        2392588,
+        2392598,
+        2392692,
+        2392702,
+        2392736,
+        2392809,
+        2392819
+      ]
+    },
+    "3": {
+      "confirmed_ceiling": 19,
+      "match_ids": [
+        2391551,
+        2391819,
+        2392068,
+        2392201,
+        2392208,
+        2392267,
+        2392271,
+        2392303,
+        2392307,
+        2392444,
+        2392469,
+        2392552,
+        2392588,
+        2392598,
+        2392692,
+        2392702,
+        2392736,
+        2392809,
+        2392819
+      ]
+    },
+    "6": {
+      "confirmed_ceiling": 19,
+      "match_ids": [
+        2391551,
+        2391819,
+        2392068,
+        2392201,
+        2392208,
+        2392267,
+        2392271,
+        2392303,
+        2392307,
+        2392444,
+        2392469,
+        2392552,
+        2392588,
+        2392598,
+        2392692,
+        2392702,
+        2392736,
+        2392809,
+        2392819
+      ]
+    }
+  }
+}

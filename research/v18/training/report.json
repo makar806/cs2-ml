@@ -1,0 +1,642 @@
+{
+  "config": {
+    "size": 128,
+    "context": 1.5,
+    "min_side": 24.0,
+    "width": 16,
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "flip_probability": 0.5,
+    "window_jitter": 0.05,
+    "scale_jitter": 0.1,
+    "color_jitter": 0.1
+  },
+  "metadata": {
+    "train_manifest": "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\data\\train-main.json",
+    "train_manifest_sha256": "6d15b9a027b7e96055935a96633abf15d6a4ccc8ae4c4c05ee788b0a986c209b",
+    "train_match_ids": [
+      2391828,
+      2392061,
+      2392131,
+      2392202,
+      2392211,
+      2392213,
+      2392269,
+      2392280,
+      2392290,
+      2392296,
+      2392316,
+      2392340,
+      2392396,
+      2392413,
+      2392452,
+      2392561,
+      2392621,
+      2392622,
+      2392623,
+      2392655,
+      2392664,
+      2392693,
+      2392701,
+      2392709,
+      2392724,
+      2392763,
+      2392776,
+      2392782,
+      2392796,
+      2392808,
+      2392825,
+      2392827,
+      2392906,
+      2392911,
+      2392952,
+      2392967,
+      2392971,
+      2393008,
+      2393020,
+      2393023,
+      2393042,
+      2393060,
+      2393062,
+      2393080,
+      2393083,
+      2393100,
+      2393112,
+      2393152,
+      2393174,
+      2393175,
+      2393180,
+      2393248,
+      2393281,
+      2393332,
+      2393338,
+      2393340,
+      2393398
+    ],
+    "represented_train_match_ids": [
+      2391828,
+      2392061,
+      2392131,
+      2392202,
+      2392211,
+      2392213,
+      2392269,
+      2392280,
+      2392290,
+      2392296,
+      2392316,
+      2392340,
+      2392413,
+      2392452,
+      2392561,
+      2392621,
+      2392622,
+      2392623,
+      2392655,
+      2392664,
+      2392693,
+      2392701,
+      2392709,
+      2392763,
+      2392776,
+      2392782,
+      2392796,
+      2392808,
+      2392906,
+      2392911,
+      2392952,
+      2392967,
+      2392971,
+      2393008,
+      2393020,
+      2393023,
+      2393042,
+      2393060,
+      2393062,
+      2393080,
+      2393083,
+      2393100,
+      2393112,
+      2393152,
+      2393174,
+      2393175,
+      2393180,
+      2393248,
+      2393281,
+      2393332,
+      2393340,
+      2393398
+    ],
+    "train_samples": 205,
+    "prediction_files_sha256": {
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\visibility25\\batches\\d\\v18.json": "0698cd18b15a2490d0218a40f1df98459a5fa3fad87e2019449c2f8b46f4f0e2",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\visibility25\\batches\\b\\v18.json": "b23ccce8a4f95bc1eaeb4ac1326b2248e60ccb5581b0a3c029b37ae9ea081946",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\visibility25\\batches\\c\\v18.json": "429ed283e958210ad457bf1e062009142b4e43422f2161e7aa5b780f93411dcb",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\visibility25\\batches\\a\\v18.json": "53dcdc54b0f30ef855771052c6ee4d2de7a004d08d12c1ec48964d8d4068b4bb",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r02-p00_f00634.json": "7d28d3e428c9b7fcb75ed1cdc353a87ba5ba560b2f09f81e92ac79e3e6967f2d",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r02-p00_f00928.json": "3ba84413a52596c7db80a5c66b7c3e57d1684bb410c110438375049bc017ed56",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r02-p00_f01025.json": "4ea3a4c6bf7583019260d988693e5157ebb2bd0825f20fd2459fe897923fd5dc",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r19-p03_f00360.json": "1648804902d2f37b91272468026b44839cc1a74a0428e92f2505f0750913e8ec",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r19-p03_f00440.json": "5f5f4326324743ebbcda5cfef9eeb2903c271f10129f4b693fb1b77ceda869de",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392202-de_dust2-r19-p03_f01831.json": "d42e23bf978bd3dc79eefb3ada7cf06529f06544c84d9cdfdf99d0d297b553b7",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392211-de_anubis-r03-p01_f01090.json": "f863aab9ff1f74ed357ab0b00f5b301cea69d7cd05f100aeeac673ffd585a3d7",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392211-de_anubis-r03-p01_f01298.json": "25c04e9b3e7545ce0d798313d8252545c18c3d80f98ba4877990a8badb14503a",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392211-de_anubis-r03-p01_f01383.json": "850ea96bdd02041908a57b76f9d77d7b51c4b473d55c802b15b9400117eae588",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392211-de_anubis-r05-p07_f02390.json": "ff30613366a7fe125a8b84c339cdb28563b89e468c6fefcf46aa1c0e0772435f",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392213-de_mirage-r08-p01_f02095.json": "86d8989c3165be3f9e36c0aef75dcd52b0243f10bac02a36facb1af7d139b8e6",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392213-de_mirage-r08-p01_f02130.json": "4143bf6f44288862500f6c3edcf1ef7c429a60596058c7f0e7c46a245086af52",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392280-de_dust2-r04-p06_f00355.json": "91f531aac43d839f91e248db7e6474a3849bc35071792ae8d8b8bb1115027e9d",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392280-de_dust2-r04-p06_f01047.json": "fe99dff853238a17a73fa83b9e311dce2f1912117b3e60eba010c291598fdf31",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392280-de_dust2-r12-p04_f01411.json": "4de2e55d45ea747aab75bf03601f5b39b1e36f954a6bd8ca00ecb64e66a4b2a0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392280-de_dust2-r12-p04_f01460.json": "ff96993cdf9f2c092b341733c7f6a6e5688d61bc38634c347fdba17ec1208fb6",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392290-de_ancient-r13-p07_f00519.json": "a01d213cfb139082782b27e3a97bb72efeb9a5d4bb77dcc414bde4269513c4d4",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392290-de_ancient-r15-p03_f01999.json": "99df0be489b197f137d41b9777b568bd14aeccb4a7df02e6dce383c777b8df1b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392296-de_overpass-r06-p00_f01752.json": "09b0f4f5a1565e59595c63b9dc25ed226e24b2204fa77408db4b628a3c3f6c85",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392296-de_overpass-r06-p00_f01885.json": "b0fb3678178445289f4d42e85e40e3155bfd199ba43ffd708e260161f266aca1",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392296-de_overpass-r17-p01_f00610.json": "bedcfe478648cc979e70020bb85d8fb5ac735489f2e11172484b115568b0e4a5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392316-de_inferno-r08-p05_f01936.json": "9e179ba547444b393183f74150c9fedc49038e7534e07424676e088102dafe21",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392316-de_inferno-r08-p05_f02003.json": "3388db4debf43465757eb4ed6121a97b7d3ac45a41d0593307218a7af66d7ffe",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392316-de_inferno-r10-p01_f00700.json": "522c3ddfdae2eb707e623586ed34d0e6ea5fbf5a28b6639448e8ad6721c9a0ee",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392340-de_overpass-r08-p07_f00818.json": "133acb923bb8ed9e04c07ecc13b6cbef7d26c48a67a751a86d6ddbd13fecf512",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392340-de_overpass-r16-p07_f01212.json": "962135a78e2113c5c29e577e0307c245f44462c910ea13aaf02ce9679c8cab79",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392340-de_overpass-r16-p07_f01296.json": "70f24da5f35b78eec6e29658960ee22ccb464afdb8d2244be441f76fe8003d8e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392340-de_overpass-r16-p07_f01935.json": "f5e480f93d5645717149dc5379e50cc0a3e52f5e8c5edf80f196001e235f689b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392561-de_mirage-r01-p06_f01387.json": "04d1d17deca02504ac2a7cc378c43d470baea2d9016e21a35cf2887c79099276",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392561-de_mirage-r10-p01_f00655.json": "234d11ece49d69345f3c60b52abb4b5003fb47003ea240690587b8d893e4d43d",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392561-de_mirage-r10-p01_f00886.json": "eb8c126e1cec4c27d789475dace4d1a2597c7d01bea62d9f48c5c064c9db3ae6",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r02-p02_f00506.json": "895d1d397f73e8273d52d26d4ffffc5dacf045c57562afbffc9217e2eaf9573c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r02-p02_f00975.json": "9cadee3d39e542489d95a91770031e7d0e4a2a6a4f0f9d42ecf92cb5b749cb4c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r02-p02_f01020.json": "9c623b691aaee4749a876bb26b96aed3bb0f17b33541a17f54300bd853952462",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r02-p02_f01060.json": "80f035cd46432af2d2842508fe27d8d288e628d713f8e7f1c321fc6d7808414e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r14-p03_f01388.json": "5b89714327b614db7b8961233d3f8c614c4d19cb62d94a275836b2fe91518b58",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392621-de_anubis-r14-p03_f03127.json": "f308f82ac1c6156328564b00ffc7a4a2037da19cad1288e04afdf3822db08237",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_anubis-r23-p04_f02155.json": "03858ff58f8db4c6bb8ed9e71041a657ce86d6e64cd5b07ff94a8ed0a2387e16",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_overpass-r04-p05_f00724.json": "1f08901b95b505bc50a566971ba888849d810848381aff83dd63b38d7d60ed7c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_overpass-r04-p05_f01783.json": "0e9ed4a11525253d66a79100a591d1841340bd33c9e046490f5963e0ecb8ce30",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_overpass-r18-p06_f01070.json": "f672e053281150d4d49ad18c48806e607bc120746122f10b7c191e65635f1a48",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_overpass-r18-p06_f01114.json": "65d972b012803b96b0cc9abfa67f62be386d5412b13df4cfcaf549f98101e7aa",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392622-de_overpass-r18-p06_f02885.json": "26b270ba3492c6223939a00306d99bb56501b6175c99cdf299b782a9ca388f28",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392655-de_overpass-r09-p04_f02775.json": "7a133da792d20c7f0590ec3c0489e810ab954c162dc24700d0fe9de4d136fae4",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392664-de_inferno-r06-p08_f02855.json": "dd099df75a3283b2f484b17e22887abffbe34e2b99081f6635815204721d2fbe",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392664-de_inferno-r21-p07_f01460.json": "dcb3ae35343004590db702c9b01785dda9e44949b6b97c15730859a81b92ef85",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392664-de_inferno-r21-p07_f01524.json": "cfb1dbb4318d04259ab77649a23e27d640895ce28816058aeb856a1797163d3f",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392664-de_inferno-r21-p07_f01557.json": "5259ac557e0fb6cf028ffb862b822c5f55f6705ccefa0e7a84a49447e508e3e5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r04-p03_f01511.json": "237eb60f3c69653425c4ad5c474f3c53a670ab99df1add5f44be71d11bd53961",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r04-p03_f02279.json": "13e06f51e863db3a21dd946c8845918a0a26da0aab2f1e13316c74c3f43ac46e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r04-p03_f02511.json": "c3b04016eac9bc316eacd537dcabb09a204b79d03150dfa09e1a51e17c50b712",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r07-p05_f00488.json": "62a16b26a8d1ea818e52b5ad018b54ee26cfbab148ade563298eb73248610496",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r07-p05_f00528.json": "2b4e1705b61e1a86a1cddf60fcfa6b1c90dc3d3b22e65d4f5c0bc70a846546bc",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r07-p05_f01080.json": "7c5459ce66ef2da117baa31f2170c90c5c2fb37acfc134ce13ce41f959330f2f",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392693-de_nuke-r07-p05_f02141.json": "670042b116ae835e09db4d46802563147648b741f2d3f67120a6dba2f7bd87dd",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r01-p04_f00469.json": "dfe23069826ffd85fbfa232eb103f1484b9be2d5d1fe22732b99f8b08d3cb9b5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r01-p04_f00506.json": "e4533071c5fd268b6c20162a20bcae335b60af7c2c8aeef58336a641d0b6554a",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r01-p04_f00557.json": "268ded1de42fafe5f2961ef0313f182ef0ffdf673e102cce60f365bb9589bd3b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r06-p06_f01519.json": "20220e696fbade51a48c11e7a3a56b7a77913601c3c26ef0d00756bc63ff9960",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r06-p06_f01564.json": "eafac2f87864b0617c481a94abf04b5f51875c3b8806a9ced7aba37d8467a829",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r06-p06_f01604.json": "d47a156bccc830d87742a9d3f8069b0fb5a8109f82a99800535081c6d125dd74",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392701-de_inferno-r06-p06_f01659.json": "7a5d859161e538609e252aaa0484d05b3c1c64f0a3cf0689c39499e5ac234b40",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392709-de_dust2-r01-p08_f00650.json": "c3f955e51c602410e99605f804b91658a4ed70eefd3960bd3a8589c3e03b8de0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392709-de_dust2-r01-p08_f00723.json": "1a16876c3a5b0806d0d53881904e8f7cff9d6b9022ebf025733dc9857710f4b2",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392709-de_dust2-r01-p08_f00763.json": "9ccde41f06ce26cbd7eaa36618e066aae59123c084c28961d1e6782540647560",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392709-de_dust2-r01-p08_f00840.json": "78addf9a21d6589eba39fe48d00bb334ab912acd7648eb24db866a185db76f62",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392709-de_dust2-r13-p07_f02284.json": "dc71bf2a250056e5fe24884c52445d44c5c6156912064da01771c4d594ddd633",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392763-de_mirage-r15-p05_f01812.json": "6685f0bf888150729e94bb374a0e2b61d972a3691d0bf4762cdabb90075fcf50",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392763-de_mirage-r15-p05_f02889.json": "a11defd2f97217bae0f90c442722221e77403c01bd3f302ddacb62714921f6d2",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392763-de_mirage-r15-p05_f03136.json": "f041c6edf5578c3f97d6128d562b5eefb8d12507b5a96010ed0b33c484a9702a",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392763-de_mirage-r20-p00_f02065.json": "d69553cec00724abc37f458d62678cb88c2c927bb4753d2cdd83381d37424391",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392763-de_mirage-r20-p00_f02477.json": "2eeecd369852a59dfa262ea897b31a36c28fa44f504c3b58ba15822231b20bc5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_inferno-r01-p09_f01341.json": "9891cf5c2ba20ab647ef0bb9214dd6fd56888f12ee9ced2839e51daeac261038",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_inferno-r01-p09_f02046.json": "44ffb5e5d8a3b3a4dd7821b4f18a168b966f7f8fab2222c18a0ac0e404e8dd50",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_inferno-r12-p03_f01206.json": "98dedf17aad3240bba19255a4dcd88ba54353a97ae9747c033752d0706dfff80",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_inferno-r12-p03_f02997.json": "3b126fc754fa55c78a062696f9e7b6d965cf196537a5e47789eb5ae0b868d441",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_nuke-r09-p09_f00416.json": "50d354721ea1be70ceff3f4f060e1a3fa13b9452de6139bf4c97f536ebb417c6",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392782-de_nuke-r20-p06_f01907.json": "a6fede9ef880155dc815cbf327b543de42dba0592bf2a8fee361ea8b952f5ef2",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392808-de_mirage-r13-p05_f00505.json": "68ad532f5743caa1485acfe905ec0568963781048980a6bde204afaee7ebea5e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392808-de_mirage-r13-p05_f00955.json": "f11ea8699008a7d1785fd05f09a0ec815d70e94ec0e50a8439e37c658e200db0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392808-de_mirage-r13-p05_f01260.json": "87fa204b66b14385bedb1afe11470807a78e77404ba56d34a72a9a714227e4f8",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392808-de_mirage-r26-p04_f00805.json": "2272105b879733a69115ffabc1555596c9c0c6dc4fb5df54e2aa13c764686418",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392808-de_mirage-r26-p04_f01864.json": "0a13d5c553ecf8c36369b4e21655b73532f587f4a603718a5f4dc3c49f4cc083",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01011.json": "c366f54b856d6545aace8fd38c25e4c2f019165126125d08c8e25c17cf104185",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01059.json": "04b7dcf20541797f20304c28914311e15407fb686cf88a532ced9ad20fe142bb",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01104.json": "5efb918139c1d3507e642747d8718c45c2b63a02fbe3d79c8081d08f3ac8ded5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01144.json": "700178b0636a9435651d8ee79d94e59870caaec61b3041f8a4a07ccbf4e7d951",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01175.json": "0e8afd7c53238dad1d64340edbfb375c9b4121c35458eab536375f039b3b9c80",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r01-p02_f01215.json": "18edeff486ad8fcfe66c52393446bfdc6b91584a598b8521f7c232c7d9070fa8",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r19-p00_f01865.json": "e032f2d93bd32fe94ca47a85095b6ba3138f9fda272eeae118b1a8ea7c278475",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r19-p00_f01910.json": "f3db9590680478685c588b74ac4b60342a7f82b41abd8aa6322bdf16ee35d6c0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392906-de_dust2-r19-p00_f02054.json": "817c1d1cfb8c92f032c1e252811a76d9ac00350e03b3a48989b66dcedba5c543",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r11-p04_f01845.json": "e595a6696e125563202f59d36e230db25ff92c465db86ef4a5c8794f82cac8af",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r18-p03_f00687.json": "177b9d6ca5f95d14d5ba953a14e91e430699cba2b83a969352409c6b77df6f23",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r18-p03_f00732.json": "ee904737a4640686e5cbf912493e5a6403a9f12b73b82e2a146f2d8840e0f0fc",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r18-p03_f00772.json": "75e557882ca05357e143b1b2fc2a477fb7862e11c6a1860f90926737a2c47d2d",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r18-p03_f01183.json": "e1f11220164ef5b0fd3dae95a9c1b3b27325c3bac4ccc8c5df2fbffc3e7c44ef",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392952-de_nuke-r18-p03_f02169.json": "ce703b05d5e4930056a3515960c84ee764a81cb338d5dda5f11f9dccf4838987",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392967-de_dust2-r08-p06_f02591.json": "ea39005d2529665b5b261ecc7525e1ea8499ecccbb04d61a883628cf68e39c72",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392967-de_dust2-r08-p06_f02631.json": "fc9874a3c2848ebac3ac6d8468ae43f216fb28da00fb2d6076f0dc52540b65a9",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392967-de_dust2-r11-p04_f00518.json": "cfac9ab58e9fa372fda8141b53c0557fe040d2ba4b4d592a9eb084e812b40219",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392967-de_dust2-r11-p04_f01096.json": "430b8e93fb039680df494250a5676bf7f531c1db1829da19562028bf3a9d85d5",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392967-de_dust2-r11-p04_f01236.json": "258205e2aec46c8091f6b86dd01c2e213e1ac1ce3ed5164f007466362c5e5a57",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r11-p00_f01942.json": "87283c14062398741136627df214b053cfd0ec30de3e9c9be0edaff3e7516f8c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r11-p00_f01986.json": "f7682c6aa49c1a691ce800d962a8ea459bd8ee4039c838097b9c99b9b47f48f9",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r11-p00_f02026.json": "e4e7b860fb601e8b8c5cd525c32b1a4841e49eaf32f0a9dc69c74c424c28c4b9",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r11-p00_f02687.json": "4f745b4a0ad65477e572d85502d7cc1c534d906dae5486dc1faaf7c199e972a4",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r12-p06_f01043.json": "6a8338e8450695c411fc2d0100fe3c8b89af5a5087d5e982fd597d175774cf3d",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r12-p06_f01322.json": "2966cd885e30347271485ee43a8dbe95da1dbc8c3dbe8d644333be1b82661942",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2392971-de_nuke-r12-p06_f02002.json": "28b326e7ec2e8326381856d66c35a24d2cd00c4c7398ab225c5d11748a3cec6c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393060-de_ancient-r02-p04_f01402.json": "4f96b4c15aad577d22b3118f49e5b7bd16895389eb398505c9006ff6ceeafd57",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393060-de_ancient-r15-p00_f01471.json": "efa553d2a5353c2bd23960f54ae1207d5bde2d32d22ea3a233f757d224617478",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393060-de_ancient-r15-p00_f01848.json": "c84a83554404d0490e59b5f1ed7af37eb6ec7fa6beb144678cf4b081951b2faa",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393062-de_nuke-r16-p00_f00478.json": "6ad2ce1ddfade7534a828abe889bfaadbdb2c7c403544e53d1f2a0ad5f9a32e1",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393062-de_nuke-r16-p00_f00526.json": "412d2f4a75adc7cd82683bd7779d5472980ff842d5b5360d7d222be9eaa27403",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393062-de_nuke-r16-p00_f00570.json": "b51942491c5216d0c89218729bc41d5cfa385251bece9f51de15e3fad48468f0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393062-de_nuke-r16-p00_f00610.json": "7655b8a8deb5540c752b2217db24b07fdfdc46443bdc97d3d182fe7d4a06e2da",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393062-de_nuke-r20-p06_f01148.json": "43f58e4081f38d7261a69cfe8461d2ded857ddbb0e0f60dde1a18fb418d7abbe",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393080-de_nuke-r11-p02_f01801.json": "5df97d83dc605658cec69cda9f0c51cc9b6627ecb506a87f8ae279f613e2328c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393080-de_nuke-r14-p01_f00559.json": "261ef817fd8c72e8255a3bac091bc8c731244dedf328d43fda33dd86618ca56b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393080-de_nuke-r14-p01_f00599.json": "ee0d5adf4f4bfa7a99bc179a1ab1305de31195e3f2ccd3ecbdb05f0d68cafd82",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393080-de_nuke-r14-p01_f00709.json": "f2b6346df5c46326e95e872033c3d788bf7129609b54af9472be73973b7b2364",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393100-de_anubis-r10-p05_f00760.json": "69348eba14f54015f939e439dda4eb881f509ee36684e0df64fc1ec6dda82055",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393100-de_anubis-r10-p05_f01923.json": "81c298b9cc47723cd0aa78490ae9d220bcd32dcb0ac63f00c10746c7b8027152",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393100-de_anubis-r15-p05_f00479.json": "9c9a0416068af38f183c8b3fed78efaf7bd0df9fbf7b6b7a7039a309f101617c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393100-de_anubis-r15-p05_f00524.json": "2682a3a78e99a8b4b9b74263eb94b28e811229f5110f58f3a7ba5c7c5a61d6b3",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393100-de_anubis-r15-p05_f00625.json": "655c597ddfd5bcbb02a03da952b94396fb79047e077ee94b848310293b4da522",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r09-p02_f01789.json": "1c464fc5f126d64e503ec8d96d16f8af649e90f1ac3cf120de46b878c03391d8",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r09-p02_f02262.json": "46e879f0f3dd9826a73fe300d29404e8734e102163ca97b8da1ed28dc5479264",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r09-p02_f02310.json": "746861f1adc5f5a5832e3d9d6df8a1ae5b07b71c0d474c9c1a327776b6e07b74",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r09-p02_f02355.json": "3aabd8ecbde093eb297df9d3e22f324ed5bb5a24fdbf03cf70fce779c99947ae",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r09-p02_f02395.json": "259cb256ba8667a1418cf56c9229c0b2ccb2ef2866dd15152846fe589c482938",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393112-de_nuke-r11-p05_f00989.json": "ab1591d4cd4ed5a666b78e04c131d22b0ca98100a46be6f40f7a95901c209d83",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r11-p08_f02533.json": "0710113af43690fa803baa5455719b48e6821aafa5cfcab880cdfef94730c404",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r11-p08_f02578.json": "e564901967a868c6d9de4535ef651b7405d00e222a89380510fc26873ccb0eda",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r11-p08_f02618.json": "9d0c77f0295b4bf0d0394da910846c99ed6c0a9380d0ca3c1e949c31a9855e43",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r11-p08_f02686.json": "2643f32d547ebf5c5ed5f586a3b504b7e86278ed063b81acb179e1d0e1b6ccfa",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r19-p06_f02618.json": "4994d007375a27791afc476105f19720816240d997879085d509475cec8c9e0f",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393152-de_ancient-r19-p06_f02715.json": "7a5dece18713b393918aa0227347fbd3012262ea6e5d054c420e08373702e48e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393174-de_ancient-r06-p05_f00856.json": "0c090084e6f863232aaac48f5b267de7cd1a3696eb157cd6c2b4aea0def0ade2",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393174-de_ancient-r06-p05_f01200.json": "b95731e56f56bcd7aa69655a9e9a870231bdbfae28522724400c3e373db76f89",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393174-de_ancient-r13-p05_f02459.json": "ccce5267f44ac5a4da00dd98e68f2d94583563e6f46db858a7158b39c32d5598",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393174-de_ancient-r13-p05_f02567.json": "2d39f0fde5e02d4901755d31c8436dbf5138d1b64dee0f0aeac55ac429cd1f83",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393174-de_ancient-r13-p05_f02939.json": "559f3409bd72abf1e382f3dcb247f4e1eb70dec6d1f229123f66565b724883f6",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393175-de_inferno-r01-p09_f02790.json": "63c4ada06271bad88a74df308c131e8db72e1017e5f341cd7b7b74e32f7f0ee7",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393175-de_inferno-r09-p02_f02620.json": "68627acfbd3517db7f09e29672c62e6a1641bf30797d78a56d5ced406cd759bd",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393180-de_ancient-r06-p00_f01115.json": "e1ea1fd43535c51a7de0658a6c9822e9e702d0129add12b2037944a4edfd5227",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393180-de_ancient-r06-p00_f01150.json": "e6dff20aff473018777d7862ace66d07413b4b64fcd78f46ac76e7591bba3345",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393180-de_ancient-r08-p08_f01584.json": "71917c6bb3b9df81998eb8ebc26a913ebae870a86a926058e19c5d7f63aa12a9",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393180-de_ancient-r08-p08_f01698.json": "177a202cd6fab696c90e3b8729a9a9ef6ca1e99da13f1dc7b9edac6b08a09dd3",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393180-de_ancient-r08-p08_f02307.json": "dcfbd14215214eec4621ad99ed2837bcb4d4b30999a93490aeac65d6697b0a8e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r07-p07_f00566.json": "0888cd1e289e495eb5c7e5ce3f6457a49f479fb56ad62e7040cee5125e148bc3",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r07-p07_f00651.json": "3fd0881bfcc7d6f193ec90e31396d9e7674024b3d41214d6c8d408988ed96280",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r07-p07_f01275.json": "fcc399380c1ad4d67ddadd6ef16425c088f2c96bdfa439ef15962adc918cfa02",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r07-p07_f01315.json": "7cc4836e14d44cec839bd0fee2537028ace73dabb7b0f42df4297fa5af43898b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r13-p06_f00729.json": "e18b197c4949cbbd59b5c1a089b90d3f5369f34910c06111fa3899707edc7b6c",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r13-p06_f00774.json": "6f9e0b80946a35efabb3b669d51a6f3a932147cd636038348512cbbec645a721",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r13-p06_f00814.json": "ff284ce88eb22f7acd0b4fcaa6b02aaa4aa1f77290d6a8fc0c386141b5d9801a",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r13-p06_f00846.json": "bf6b578e5cb46997050e6067f0e24a15413376550f8e365116d02153a4201af0",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393248-de_overpass-r13-p06_f01177.json": "a16fbbf68932d6d98eb9607463c033a8b1c22c4ff15d13f8d9658859f29ffd8a",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r02-p05_f01313.json": "967defe11f09fea80e5802eb612099949ccc3b0218a985442098bc20716c7c1b",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r02-p05_f01518.json": "2368ce512f782115f0ff0b63d2158fa869480277626360b065a65adb2487f818",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r02-p05_f01563.json": "6faa85fd123ae068a5fe67eccfef2c22dc83f6983017c2b0270e7588f1d4599e",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r02-p05_f01799.json": "78ee1d483c99e53d55514038a217ba9a1cd4052af650b54371f5941476888aba",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r02-p05_f01839.json": "f9c12b092f2559cdfaa5b3981065f67ccd9322e5b672d2d27a39cafad896ba14",
+      "C:\\Users\\makar\\Documents\\Codex\\2026-11-30\\c-users-makar-documents-codex-cs2\\work\\point_v18\\historical\\predictions\\multi_train_2393340-de_anubis-r06-p04_f01674.json": "f99057d03d428895bb2d65667fd21cfb7610941e5f39cbbb6aee4f6c58799b54"
+    },
+    "steps": 260,
+    "epochs": 20,
+    "changed_state_tensors": 42,
+    "selection": "fixed last state;no DEV selection/early stopping",
+    "augmentation": "TRAIN-only mirror/window-jitter/RGB-color-jitter;spatial masks follow exact transform",
+    "elapsed_seconds": 368.1472145999999,
+    "torch": "2.11.0+cu128",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "code_sha256": {
+      "build_historical.py": "efbf9b31e2a658e8a7f70d90014fb9e7b3790a8a310355ab83a58b9dc4b4134f",
+      "evaluate_old_dev.py": "4aa9b4e43609d79f94ab2daf3bbe44a64082940eea96b2ec455df487fcfa6ae5",
+      "infer.py": "c399a00df49bc74cd2141dc41f08b1437b19d8445e3f1a5cc1be45944e1ead7d",
+      "point_data.py": "a43ff456b0bd4dd39b97f55ca59a219e171cf43245ec536f5717f373cca68c64",
+      "point_model.py": "9dd8ea91a2c0c2448aa210b07b7cac99d98400f2ca4266911528d23e99771a63",
+      "point_runtime.py": "35ea0b7ed1bd48e2d6cb11c8835444d9e8bbefd512615c439737798d156b4bfc",
+      "test_point.py": "3ee5ba5fe4c60d24463f970ef77989a321d5b9bcd7c5854c09e247461d1a22e9",
+      "train.py": "dd2e59a98b5fae1b08c08a13d1cfce58765f84c8575e1e1def3227913010eabb"
+    }
+  },
+  "checkpoint_sha256": "90291eec4a8d51a962073ac89b0cd04df5efd8946f444b15627f1a8d7a45d3c3",
+  "checkpoint_reload_exact": true,
+  "training_log": [
+    {
+      "epoch": 1,
+      "steps": 13,
+      "mean_loss": 1.0136625950153058,
+      "last_terms": {
+        "bce": 0.554830014705658,
+        "dice": 0.49157798290252686,
+        "point_mass": 0.13815028965473175
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 26,
+      "mean_loss": 0.7667093506226172,
+      "last_terms": {
+        "bce": 0.5341914296150208,
+        "dice": 0.4656936824321747,
+        "point_mass": 0.17769895493984222
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 39,
+      "mean_loss": 0.7000794227306659,
+      "last_terms": {
+        "bce": 0.43357574939727783,
+        "dice": 0.3869780898094177,
+        "point_mass": 0.07339110970497131
+      }
+    },
+    {
+      "epoch": 4,
+      "steps": 52,
+      "mean_loss": 0.651090186375838,
+      "last_terms": {
+        "bce": 0.3756951093673706,
+        "dice": 0.36471301317214966,
+        "point_mass": 0.04170388728380203
+      }
+    },
+    {
+      "epoch": 5,
+      "steps": 65,
+      "mean_loss": 0.6159943617307223,
+      "last_terms": {
+        "bce": 0.4215400218963623,
+        "dice": 0.3866002857685089,
+        "point_mass": 0.0740341767668724
+      }
+    },
+    {
+      "epoch": 6,
+      "steps": 78,
+      "mean_loss": 0.5870528542078458,
+      "last_terms": {
+        "bce": 0.3545297682285309,
+        "dice": 0.325132817029953,
+        "point_mass": 0.04946400597691536
+      }
+    },
+    {
+      "epoch": 7,
+      "steps": 91,
+      "mean_loss": 0.5606474234507635,
+      "last_terms": {
+        "bce": 0.3445513844490051,
+        "dice": 0.33433350920677185,
+        "point_mass": 0.03716300055384636
+      }
+    },
+    {
+      "epoch": 8,
+      "steps": 104,
+      "mean_loss": 0.5325693144248083,
+      "last_terms": {
+        "bce": 0.3381249010562897,
+        "dice": 0.29971420764923096,
+        "point_mass": 0.04679027199745178
+      }
+    },
+    {
+      "epoch": 9,
+      "steps": 117,
+      "mean_loss": 0.512364210990759,
+      "last_terms": {
+        "bce": 0.36550113558769226,
+        "dice": 0.31564831733703613,
+        "point_mass": 0.10892846435308456
+      }
+    },
+    {
+      "epoch": 10,
+      "steps": 130,
+      "mean_loss": 0.5039759943118463,
+      "last_terms": {
+        "bce": 0.3261597156524658,
+        "dice": 0.28577929735183716,
+        "point_mass": 0.057073961943387985
+      }
+    },
+    {
+      "epoch": 11,
+      "steps": 143,
+      "mean_loss": 0.4971404259021466,
+      "last_terms": {
+        "bce": 0.2925301194190979,
+        "dice": 0.2544688284397125,
+        "point_mass": 0.019448354840278625
+      }
+    },
+    {
+      "epoch": 12,
+      "steps": 156,
+      "mean_loss": 0.48741934391168446,
+      "last_terms": {
+        "bce": 0.2775321304798126,
+        "dice": 0.27057740092277527,
+        "point_mass": 0.03333612531423569
+      }
+    },
+    {
+      "epoch": 13,
+      "steps": 169,
+      "mean_loss": 0.4796075110252087,
+      "last_terms": {
+        "bce": 0.44007542729377747,
+        "dice": 0.3096681833267212,
+        "point_mass": 0.0592120997607708
+      }
+    },
+    {
+      "epoch": 14,
+      "steps": 182,
+      "mean_loss": 0.4630873203277588,
+      "last_terms": {
+        "bce": 0.3244423270225525,
+        "dice": 0.2439965158700943,
+        "point_mass": 0.021490318700671196
+      }
+    },
+    {
+      "epoch": 15,
+      "steps": 195,
+      "mean_loss": 0.45290572138933033,
+      "last_terms": {
+        "bce": 0.3220107853412628,
+        "dice": 0.24622200429439545,
+        "point_mass": 0.0192288625985384
+      }
+    },
+    {
+      "epoch": 16,
+      "steps": 208,
+      "mean_loss": 0.44869924737856937,
+      "last_terms": {
+        "bce": 0.28924983739852905,
+        "dice": 0.24944563210010529,
+        "point_mass": 0.019995469599962234
+      }
+    },
+    {
+      "epoch": 17,
+      "steps": 221,
+      "mean_loss": 0.4329713468368237,
+      "last_terms": {
+        "bce": 0.2672049105167389,
+        "dice": 0.22363533079624176,
+        "point_mass": 0.011589564383029938
+      }
+    },
+    {
+      "epoch": 18,
+      "steps": 234,
+      "mean_loss": 0.43637522138082063,
+      "last_terms": {
+        "bce": 0.2617432475090027,
+        "dice": 0.2307208627462387,
+        "point_mass": 0.022970566526055336
+      }
+    },
+    {
+      "epoch": 19,
+      "steps": 247,
+      "mean_loss": 0.42136083657924944,
+      "last_terms": {
+        "bce": 0.35861456394195557,
+        "dice": 0.244407519698143,
+        "point_mass": 0.029499201104044914
+      }
+    },
+    {
+      "epoch": 20,
+      "steps": 260,
+      "mean_loss": 0.41102734895852894,
+      "last_terms": {
+        "bce": 0.3218466341495514,
+        "dice": 0.24926887452602386,
+        "point_mass": 0.016081590205430984
+      }
+    }
+  ],
+  "dev_matched_crop": {
+    "scope": "matched-crop diagnostic only;not all-ID end-to-end recall",
+    "samples": 6,
+    "assigned_matches": 7,
+    "represented_matches": 6,
+    "baseline_inside": 5,
+    "learned_inside": 6,
+    "rows": [
+      {
+        "id": "2391952:1463:0",
+        "match_id": 2391952,
+        "frame": 1463,
+        "detection_index": 0,
+        "baseline_inside": true,
+        "learned_inside": true,
+        "baseline_xy": [
+          622.4014282226562,
+          386.7217102050781
+        ],
+        "point_xy": [
+          618.53515625,
+          370.5390625
+        ],
+        "point_method": "learned_heatmap"
+      },
+      {
+        "id": "2392298:1957:0",
+        "match_id": 2392298,
+        "frame": 1957,
+        "detection_index": 0,
+        "baseline_inside": true,
+        "learned_inside": true,
+        "baseline_xy": [
+          650.0658569335938,
+          288.98297119140625
+        ],
+        "point_xy": [
+          648.6328125,
+          288.625
+        ],
+        "point_method": "learned_heatmap"
+      },
+      {
+        "id": "2392797:173:0",
+        "match_id": 2392797,
+        "frame": 173,
+        "detection_index": 0,
+        "baseline_inside": true,
+        "learned_inside": true,
+        "baseline_xy": [
+          552.0793914794922,
+          328.91410064697266
+        ],
+        "point_xy": [
+          524.0703125,
+          240.2734375
+        ],
+        "point_method": "learned_heatmap"
+      },
+      {
+        "id": "2392807:2470:0",
+        "match_id": 2392807,
+        "frame": 2470,
+        "detection_index": 0,
+        "baseline_inside": true,
+        "learned_inside": true,
+        "baseline_xy": [
+          851.6173095703125,
+          262.5738296508789
+        ],
+        "point_xy": [
+          851.453125,
+          248.44140625
+        ],
+        "point_method": "learned_heatmap"
+      },
+      {
+        "id": "2393170:1064:0",
+        "match_id": 2393170,
+        "frame": 1064,
+        "detection_index": 0,
+        "baseline_inside": true,
+        "learned_inside": true,
+        "baseline_xy": [
+          668.7666320800781,
+          418.9269714355469
+        ],
+        "point_xy": [
+          673.6484375,
+          403.1015625
+        ],
+        "point_method": "learned_heatmap"
+      },
+      {
+        "id": "2393257:271:3",
+        "match_id": 2393257,
+        "frame": 271,
+        "detection_index": 3,
+        "baseline_inside": false,
+        "learned_inside": true,
+        "baseline_xy": [
+          777.0821533203125,
+          360.5452575683594
+        ],
+        "point_xy": [
+          772.6875,
+          368.26953125
+        ],
+        "point_method": "learned_heatmap"
+      }
+    ]
+  }
+}

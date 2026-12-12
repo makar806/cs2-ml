@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "duration_seconds": 0.24921279266198693,
+  "reference_angle_degrees": 34.45925229301989,
+  "sample_count": 18,
+  "sources": [
+    {
+      "session": "20261029-195836-1a631b",
+      "samples": 18,
+      "events_sha256": "1b9336efafde80052ff1dbcac12a96aa0325addf7f8bf2ddcec6f2e3fcaa02b7"
+    }
+  ],
+  "method": "Median minimum-jerk duration estimated from 10\u201390% primary movement; timing calibration, not a neural policy",
+  "excluded": "Missed-first-shot, interrupted, moving-target and test sessions; clicks are not imitated",
+  "samples": [
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 3,
+      "duration": 0.23680949148285332,
+      "angle": 42.590747353986025
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 5,
+      "duration": 0.23863334964713898,
+      "angle": 16.478549092986956
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 10,
+      "duration": 0.2220937070776512,
+      "angle": 35.10816087083343
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 11,
+      "duration": 0.3326208537916029,
+      "angle": 33.81034371520635
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 12,
+      "duration": 0.20913192087263588,
+      "angle": 20.136703130944923
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 13,
+      "duration": 0.37103238818461476,
+      "angle": 22.992612728174905
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 14,
+      "duration": 0.5745423580301948,
+      "angle": 40.71656910750824
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 15,
+      "duration": 0.2271131652480586,
+      "angle": 49.768234380787625
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 17,
+      "duration": 0.314456276345471,
+      "angle": 42.664756932480095
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 18,
+      "duration": 0.20914099872112882,
+      "angle": 30.788431412941843
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 19,
+      "duration": 0.2042993479737414,
+      "angle": 48.595442399737045
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 20,
+      "duration": 0.5703314204070311,
+      "angle": 47.54319116335648
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 21,
+      "duration": 0.23071864984783563,
+      "angle": 26.92954511977909
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 22,
+      "duration": 0.2495267678121765,
+      "angle": 45.696503701051256
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 23,
+      "duration": 0.4341380385531749,
+      "angle": 30.47273006192893
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 24,
+      "duration": 0.24889881751179735,
+      "angle": 26.030231150091236
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 27,
+      "duration": 0.2510542144898659,
+      "angle": 40.86240749990078
+    },
+    {
+      "session": "20261029-195836-1a631b",
+      "trial": 29,
+      "duration": 0.2901631644588762,
+      "angle": 29.725249496824002
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "task": "Paired offline CS2 evaluation of a learned visible-body point on frozen V18 detections",
+  "threshold": 0.21126407384872437,
+  "weights_sha256": "8fded5609c51faa1b758c4b06f52d8a7e6a33f10e5677c072a40bc89a20ca677",
+  "training": "Historical development only. One old disclosed match per map assigned to DEV by a hash of the match ID; all other disclosed matches assigned to TRAIN. Additional weak supervision may be constructed only from documented older TRAIN recordings and its provenance must be recorded.",
+  "final_sampling": "Use distinct real matches without overlap with known detector training, point training/DEV, and previously revealed test cohorts. Inspect raw video for an appearance from opaque physical cover. Select one appearance per match using source pixels without the predictions of either arm. Prefer an observable quarter and comparable later pose. Log censored candidates; retain ambiguous timing or admit insufficient measurable evidence if the pool is exhausted. Source list, annotations, five empty control frames per match and candidate checkpoint must be frozen before viewing model outputs on the test cohort.",
+  "source_budget": {"max_new_videos":60,"max_new_bytes":3221225472,"overall_video_bytes_limit":12884901888,"stop_when_sufficient_for_30":true},
+  "point_metric": "At least one returned point lies on or inside a polygon of the actually visible part of the selected player. An early uncertain appearance only affects classification when a detection could spatially belong to it. Do not equate another player's detection with a target hit.",
+  "deadline": "First observed frame at approximately 25 percent visible silhouette. Bound with last definitely below, first definitely at least quarter and matching pose where observable. With bounds [lo,hi], confirmed if correct point at or before lo; uncertain if only within (lo,hi]; miss if none by hi. Without reliable crossing, explicitly unmeasurable.",
+  "gate": "At least 24 confirmed timely hits in 30 new matches; no increase relative to baseline in empty frames with any alert or total empty-frame boxes. Both arms share the same thresholded detection list and exactly the same images. No alteration of box count, score or NMS. Record paired outcomes, false positives and limitations.",
+  "model_selection": "Choose using development only, then freeze one checkpoint and recipe. No tuning of the reported model on these final matches."
+}

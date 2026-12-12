@@ -1,0 +1,15 @@
+.venv/
+.venv-labeling/
+.venv-labeling-stable/
+.label-studio/
+__pycache__/
+.pytest_cache/
+data/
+models/
+runs/
+*.log
+
+tools/
+work/
+
+weights/

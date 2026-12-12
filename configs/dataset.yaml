@@ -1,0 +1,8 @@
+# Export annotations into data/dataset, then split by source session.
+path: ../data/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: T
+  1: CT

@@ -1,0 +1,212 @@
+[
+  {
+    "match_id": 2391551,
+    "file": "2391551-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2391551/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 45613610,
+    "sha256": "fa940d06263f67539ec42ef77bc9d147901fc3c6621a4a9a55a851d9b2a4343f"
+  },
+  {
+    "match_id": 2391819,
+    "file": "2391819-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2391819/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 28303145,
+    "sha256": "bed3ea551c1d4ecebbab377a4f6e829a020af10d08e950ae93a16c5ec128176e"
+  },
+  {
+    "match_id": 2391936,
+    "file": "2391936-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2391936/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 36856212,
+    "sha256": "4183b942786843e8f460524d72554d718a00c7fcb18aa9b9b10b2bfd1765728d"
+  },
+  {
+    "match_id": 2391954,
+    "file": "2391954-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2391954/map_name=de_mirage/round=01/player=00/video.mp4",
+    "bytes": 30692672,
+    "sha256": "b15b992d0284603eeb35323d49a85bd9d74cb5bb5b96631909a1c0ddac2e1eb0"
+  },
+  {
+    "match_id": 2391961,
+    "file": "2391961-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2391961/map_name=de_mirage/round=01/player=00/video.mp4",
+    "bytes": 59814523,
+    "sha256": "7f3348e1788181fe3d16561f8eb55440e783b1b7932ddc69ef340e593004ce81"
+  },
+  {
+    "match_id": 2392068,
+    "file": "2392068-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392068/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 57356628,
+    "sha256": "7f33d82bc862268a9d954dc3e12ccec5e552e1b74775ee26891cff9e48a304c6"
+  },
+  {
+    "match_id": 2392198,
+    "file": "2392198-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392198/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 67728040,
+    "sha256": "2935a58bdd545db94d2e43992878fac3e08b4ed8fa47b762edfe2a2b8a9be699"
+  },
+  {
+    "match_id": 2392201,
+    "file": "2392201-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392201/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 54661514,
+    "sha256": "d9b7446299708898fdb548001f96f5d7f9896d654bdead45747fbf2608347998"
+  },
+  {
+    "match_id": 2392207,
+    "file": "2392207-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392207/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 63866119,
+    "sha256": "12daf0b637bdb99717f8adeb2c320d910a2114320aca16b1070af37ecd3a9661"
+  },
+  {
+    "match_id": 2392208,
+    "file": "2392208-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392208/map_name=de_inferno/round=01/player=00/video.mp4",
+    "bytes": 46358250,
+    "sha256": "88f7c7494695a459e06b936bb3b2604ef460813c69df812510e085f7aebaa092"
+  },
+  {
+    "match_id": 2392267,
+    "file": "2392267-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392267/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 22045469,
+    "sha256": "1707185a6b04b92def44318c95d8d36ef0d5bdf377cfa42a2fa52a6b1cda7493"
+  },
+  {
+    "match_id": 2392271,
+    "file": "2392271-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392271/map_name=de_nuke/round=01/player=00/video.mp4",
+    "bytes": 18940847,
+    "sha256": "28e12f7fea9f5bcc71a17b77ad3ca3583c023303b4008ac5dd0a86e1a507c5e5"
+  },
+  {
+    "match_id": 2392276,
+    "file": "2392276-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392276/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 33933092,
+    "sha256": "472c4e0fd7a9d68fe92828258001f7d550261635a9ddaec883fb3f386f5b1eb7"
+  },
+  {
+    "match_id": 2392303,
+    "file": "2392303-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392303/map_name=de_inferno/round=01/player=00/video.mp4",
+    "bytes": 51551114,
+    "sha256": "3aa150a00c662ef1fc798b796de1e37f5dd3dcc0b4fec5f1ece33d88226d52b1"
+  },
+  {
+    "match_id": 2392307,
+    "file": "2392307-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392307/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 31766304,
+    "sha256": "3d7fcbbfd85844832d4caea28b1919391001f2ecf8f3be5de49c179415c781c7"
+  },
+  {
+    "match_id": 2392371,
+    "file": "2392371-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392371/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 62535653,
+    "sha256": "1c22d1bd0ccdd1a1fcbc697770086ca31049766ef47ce61f0981f4cd375b710b"
+  },
+  {
+    "match_id": 2392444,
+    "file": "2392444-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392444/map_name=de_mirage/round=01/player=00/video.mp4",
+    "bytes": 32300579,
+    "sha256": "f195c848effcf5d61b6066f6290b90924ec3ac7a6e0347494f9e8ac3df4ee27e"
+  },
+  {
+    "match_id": 2392469,
+    "file": "2392469-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392469/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 38012129,
+    "sha256": "b358f1ad36d0964b65816fc6434acd425d0baea9442a55d6bd356d8af9f405a4"
+  },
+  {
+    "match_id": 2392552,
+    "file": "2392552-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392552/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 31024658,
+    "sha256": "1061e38050af105bb3507afb30974500a21e163d3bef99851e50884577d156b3"
+  },
+  {
+    "match_id": 2392588,
+    "file": "2392588-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392588/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 43485446,
+    "sha256": "3ae3028f1d27623a8b522e75aa88dc613028df9036b352ed2600586fa2f09f73"
+  },
+  {
+    "match_id": 2392589,
+    "file": "2392589-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392589/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 65875548,
+    "sha256": "36867d9c4ab4af9d52da5bc295a3fcf3f55bc7d9a599691a56d9537b8e7d86b0"
+  },
+  {
+    "match_id": 2392598,
+    "file": "2392598-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392598/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 48073560,
+    "sha256": "0aedeec54b7c9cacbb0e4fc9ba3d36fc22988c774db3a8ad4e9f4db5c17aa7db"
+  },
+  {
+    "match_id": 2392602,
+    "file": "2392602-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392602/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 53469012,
+    "sha256": "5c4644692376d01450aa5aa2da28bc559822d6298401471547245f59c2516cab"
+  },
+  {
+    "match_id": 2392692,
+    "file": "2392692-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392692/map_name=de_ancient/round=01/player=00/video.mp4",
+    "bytes": 68757569,
+    "sha256": "ea9e91fa7c6e43f15463804925bb0f353ebc4fde708400d4f713619546a4ea35"
+  },
+  {
+    "match_id": 2392702,
+    "file": "2392702-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392702/map_name=de_inferno/round=01/player=00/video.mp4",
+    "bytes": 26517969,
+    "sha256": "fc7aa3b895ccc33286e3f962f3a6c564d82c8588f28439400326a11e6ea7a152"
+  },
+  {
+    "match_id": 2392714,
+    "file": "2392714-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392714/map_name=de_inferno/round=01/player=00/video.mp4",
+    "bytes": 37641563,
+    "sha256": "03c5b1f82a5c0fb1361c59ff2d4b75d9b50305adfa62564bd3f10d37192a709c"
+  },
+  {
+    "match_id": 2392736,
+    "file": "2392736-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392736/map_name=de_overpass/round=01/player=00/video.mp4",
+    "bytes": 59842585,
+    "sha256": "f929dbb9acaf0fcd460d0fcbe9d5aeb995fc8e84f4cc02c1d22e0bcb4c391343"
+  },
+  {
+    "match_id": 2392809,
+    "file": "2392809-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392809/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 45581913,
+    "sha256": "13ccc9494cb8e3a671c2f5298ea90267f4eaf100b6df02284c9592e9e1d3a2a8"
+  },
+  {
+    "match_id": 2392819,
+    "file": "2392819-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2392819/map_name=de_anubis/round=01/player=00/video.mp4",
+    "bytes": 43964019,
+    "sha256": "3fe7790f5212af88e5cd944c379c66a47dfc92796bdf341c98d7a191b519a4b1"
+  },
+  {
+    "match_id": 2393087,
+    "file": "2393087-r01-p00.mp4",
+    "url": "https://huggingface.co/datasets/blanchon/opencs2_dataset/resolve/main/rounds/match_id=2393087/map_name=de_dust2/round=01/player=00/video.mp4",
+    "bytes": 45338108,
+    "sha256": "fc9ad38a01f71f1d4cfe3ef010a65454f720e3a2ffab8ed9a268301ac8f1b738"
+  }
+]
